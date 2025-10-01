@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Intro</title>
+
+</head>
+<body>
+     
+     <table>
+        <tr>
+            <td> <button onclick="alert('You have cliked me!')"> First Button </button>  </td>
+            <td> <button id="second"> Second Button </button> </td>
+            <td> <button class="third"> Third Button </button>  </td>
+        </tr>
+     </table>
+
+
+<script>
+     const secondBtn = document.getElementById("second");
+     secondBtn.ondblclick = function(){
+         alert("You double-clicked me!");
+     }
+  
+</script>
+   
+<script src="js/main.js"></script>
+</body>
+</html>
